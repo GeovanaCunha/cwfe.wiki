@@ -1,162 +1,306 @@
-[TESTE AA](teste-aa)
+# Concorrentes
 
-# 🍅 TomEye — Identificação de Doenças em Tomateiros
+A análise da concorrência permite compreender o cenário em que o **TomEye** será inserido, identificando soluções já existentes e destacando seus diferenciais competitivos.
 
-## 📖 Sobre o Projeto
+Os concorrentes foram classificados em:
 
-O **TomEye** é um sistema web desenvolvido como **Trabalho de Conclusão de Curso (TCC)**, com o objetivo de auxiliar produtores rurais na identificação de doenças em folhas de tomateiro por meio da **Inteligência Artificial**.
-
-O projeto busca oferecer uma ferramenta acessível que permita realizar diagnósticos preliminares através da análise de imagens, auxiliando no monitoramento da saúde das plantações e na tomada de decisões.
-
----
-
-# ⚠️ Problema Encontrado
-
-## 📌 Contexto do Problema
-
-O cultivo do tomate está sujeito a diversas doenças que podem comprometer a produtividade e a qualidade da produção.
-
-Muitos produtores dependem da análise de especialistas para identificar essas enfermidades, o que pode gerar custos elevados e atrasar a aplicação de medidas corretivas.
-
-Além disso, a identificação incorreta ou tardia de uma doença pode permitir que ela se espalhe pela plantação, causando prejuízos ainda maiores.
+- **Concorrentes Diretos:** empresas que desenvolvem soluções de software e tecnologia que podem competir pelo mesmo mercado.
+- **Concorrentes Indiretos:** plataformas e aplicativos que resolvem parcialmente o problema de diagnóstico fitossanitário.
 
 ---
 
-## 🔎 Problemas Identificados
+# Concorrentes Diretos
 
-Entre os principais problemas encontrados estão:
+## OneSys Tecnologia
 
-- **Dificuldade na identificação das doenças:** produtores podem não reconhecer corretamente os sintomas presentes nas folhas.
+**Site:** https://www.onesys.com.br
 
-- **Dependência de especialistas:** a análise pode exigir a presença de profissionais especializados.
+### Principais funcionalidades
+- Sistemas ERP
+- Automação comercial
+- Gestão empresarial
+- Sistemas para restaurantes
 
-- **Custos elevados:** consultas e análises podem ser caras para pequenos produtores.
+### Pontos fortes
+- Mais de 20 anos de mercado
+- Carteira consolidada de clientes
+- Suporte técnico estruturado
 
-- **Demora no diagnóstico:** o tempo necessário para identificar a doença pode atrasar o tratamento.
+### Pontos fracos
+- Não possui foco no agronegócio.
+- Não utiliza Inteligência Artificial para diagnóstico agrícola.
 
-- **Risco de perda da produção:** doenças não identificadas rapidamente podem se espalhar pela plantação.
+### Diferenciais em relação ao TomEye
 
----
-
-# 💡 Solução Proposta
-
-Desenvolver uma aplicação web capaz de analisar imagens das folhas do tomateiro e identificar possíveis doenças utilizando um modelo de **Inteligência Artificial treinado com diferentes classes de imagens**.
-
-O usuário poderá enviar uma fotografia da folha e receber uma análise preliminar, contendo a possível doença identificada e informações relacionadas ao problema.
-
-> ⚠️ **Importante:** o resultado fornecido pelo sistema é preliminar e não substitui a avaliação de um profissional especializado.
-
----
-
-# 🎯 Objetivos
-
-## Objetivo Geral
-
-Desenvolver uma plataforma web que utilize Inteligência Artificial para auxiliar na identificação de doenças em folhas de tomateiro.
-
-## Objetivos Específicos
-
-- Auxiliar produtores rurais;
-- Aplicar Inteligência Artificial na agricultura;
-- Reconhecer doenças em folhas de tomateiro;
-- Facilitar diagnósticos preliminares;
-- Disponibilizar uma solução acessível e prática;
-- Contribuir para o monitoramento das plantações;
-- Reduzir o tempo necessário para identificar possíveis doenças.
+| OneSys | TomEye |
+|---------|---------|
+| ERP empresarial | Diagnóstico agrícola por IA |
+| Sistemas administrativos | Diagnóstico por imagem |
+| Desktop | Mobile |
+| Mercado urbano | Agronegócio |
 
 ---
 
-# 🦠 Doenças Estudadas
+## Nexxus ERP
 
-O modelo será desenvolvido para reconhecer diferentes condições presentes nas folhas dos tomateiros.
+**Site:** https://www.nexxuserp.com.br
 
-Entre as doenças estudadas estão:
+### Principais funcionalidades
+- ERP comercial
+- Gestão financeira
+- Controle fiscal
+- Consultoria empresarial
 
-- Septoriose;
-- Requeima;
-- Mofo das folhas;
-- Mancha bacteriana;
-- Vírus do enrolamento amarelo;
-- Outras doenças presentes na base de imagens utilizada.
+### Pontos fortes
+- Alta confiabilidade
+- Especialização em gestão empresarial
+- Forte presença regional
 
----
+### Pontos fracos
+- Não atua com agricultura.
+- Não possui reconhecimento de imagens.
 
-# ⚙️ Funcionamento do Sistema
+### Diferenciais em relação ao TomEye
 
-O funcionamento básico do sistema ocorre da seguinte maneira:
-
-1. O usuário acessa a plataforma;
-2. O usuário envia uma imagem da folha do tomateiro;
-3. O sistema processa a imagem enviada;
-4. O modelo de Inteligência Artificial realiza a análise;
-5. O sistema identifica a possível doença;
-6. O resultado é apresentado ao usuário;
-7. O usuário recebe informações e orientações relacionadas ao diagnóstico.
+- Diagnóstico automático por IA.
+- Interface simples para produtores rurais.
+- Não necessita treinamento complexo.
 
 ---
 
-# 🤖 Uso da Inteligência Artificial
+## WM Sistemas
 
-A Inteligência Artificial será responsável por analisar as características visuais presentes na folha, como:
+**Site:** https://www.wmsistemas.com.br
 
-- Coloração;
-- Manchas;
-- Alterações na textura;
-- Formato das lesões;
-- Padrões visuais relacionados às doenças.
+### Principais funcionalidades
 
-Com base nessas características, o modelo realizará uma comparação com as imagens utilizadas durante o treinamento e indicará a classificação mais provável.
+- Sistemas administrativos
+- Infraestrutura de TI
+- Banco de dados
+- Suporte técnico
 
----
+### Pontos fortes
 
-# 👥 Público-Alvo
+- Atendimento presencial
+- Experiência regional
+- Suporte em infraestrutura
 
-O sistema é direcionado principalmente para:
+### Pontos fracos
 
-- Pequenos e médios produtores rurais;
-- Agricultores;
-- Estudantes da área agrícola;
-- Técnicos agrícolas;
-- Pessoas interessadas no cultivo de tomateiros.
+- Não possui soluções agrícolas.
+- Não utiliza Visão Computacional.
 
----
+### Diferenciais do TomEye
 
-# 🌱 Benefícios do Projeto
-
-A utilização do TomEye poderá proporcionar benefícios como:
-
-- Identificação mais rápida de possíveis doenças;
-- Facilidade de acesso às informações;
-- Apoio na tomada de decisões;
-- Redução de possíveis prejuízos;
-- Uso da tecnologia no ambiente agrícola;
-- Maior monitoramento da saúde das plantações.
+- Plataforma web.
+- Inteligência Artificial.
+- Diagnóstico em tempo real.
+- Uso direto no smartphone.
 
 ---
 
-# 🛠️ Tecnologias Utilizadas
+## Atena Informática
 
-As principais tecnologias utilizadas no desenvolvimento do projeto incluem:
+**Site:** https://www.atena.com.br
 
-- HTML;
-- CSS;
-- JavaScript;
-- Banco de dados;
-- Inteligência Artificial;
-- Processamento de imagens;
-- GitHub para versionamento e documentação.
+### Principais funcionalidades
+
+- ERP
+- WMS
+- TMS
+- Logística
+
+### Pontos fortes
+
+- Grande experiência.
+- Soluções robustas.
+- Clientes corporativos.
+
+### Pontos fracos
+
+- Voltada para logística industrial.
+- Não atende ao pequeno produtor.
+
+### Diferenciais do TomEye
+
+- Especialização na cultura do tomate.
+- Baixo custo.
+- Fácil utilização.
 
 ---
 
-# 📚 Documentação
+## Zucchetti
 
-Nesta Wiki serão apresentadas informações relacionadas ao desenvolvimento do TomEye, incluindo:
+**Site:** https://www.zucchetti.com.br
 
-- Estrutura do sistema;
-- Funcionamento da Inteligência Artificial;
-- Telas da aplicação;
-- Banco de dados;
-- Tecnologias utilizadas;
-- Testes realizados;
-- Etapas de desenvolvimento;
-- Integrantes do projeto.
+### Principais funcionalidades
+
+- ERP
+- Gestão empresarial
+- RH
+- Automação comercial
+
+### Pontos fortes
+
+- Multinacional
+- Grande infraestrutura
+- Marca consolidada
+
+### Pontos fracos
+
+- Alto custo.
+- Solução generalista.
+
+### Diferenciais do TomEye
+
+- Especialização agrícola.
+- Diagnóstico por imagem.
+- Interface simplificada.
+- Foco no pequeno produtor.
+
+---
+
+# Resumo dos Concorrentes Diretos
+
+| Empresa | Site | Segmento | Principal Diferença do TomEye |
+|----------|------|----------|-------------------------------|
+| OneSys | https://www.onesys.com.br | ERP | Diagnóstico agrícola por IA |
+| Nexxus ERP | https://www.nexxuserp.com.br | ERP | Interface simples para agricultores |
+| WM Sistemas | https://www.wmsistemas.com.br | TI | Plataforma mobile com IA |
+| Atena Informática | https://www.atena.com.br | Logística | Especialização em doenças do tomate |
+| Zucchetti | https://www.zucchetti.com.br | ERP | Solução focada no agronegócio familiar |
+
+---
+
+# Concorrentes Indiretos
+
+Os concorrentes indiretos são aplicativos e plataformas que oferecem funcionalidades relacionadas à identificação de plantas, gestão agrícola ou consulta técnica, porém não possuem a mesma proposta de valor do TomEye.
+
+## Plantix
+
+**Site:** https://plantix.net
+
+### Como funciona
+
+Diagnóstico de doenças por fotografia utilizando Inteligência Artificial.
+
+### Pontos fortes
+
+- Grande base de dados.
+- Disponível em português.
+- Reconhecimento automático.
+
+### Pontos fracos
+
+- Diagnóstico genérico.
+- Recomenda produtos comerciais.
+- Não é especializado no tomate.
+
+---
+
+## PlantNet
+
+**Site:** https://plantnet.org
+
+### Como funciona
+
+Reconhecimento de espécies vegetais através de imagens.
+
+### Pontos fortes
+
+- Gratuito.
+- Base científica mundial.
+- Grande quantidade de espécies.
+
+### Pontos fracos
+
+- Identifica plantas, não doenças.
+- Interface parcialmente em inglês.
+
+---
+
+## iCrop
+
+**Site:** https://www.icrops.com.br
+
+### Como funciona
+
+Gestão agrícola e monitoramento da irrigação.
+
+### Pontos fortes
+
+- Controle operacional.
+- Gestão hídrica.
+- Relatórios.
+
+### Pontos fracos
+
+- Não realiza diagnóstico visual.
+
+---
+
+## Agrobase
+
+**Site:** https://agrobaseapp.com
+
+### Como funciona
+
+Catálogo de pragas, doenças e defensivos.
+
+### Pontos fortes
+
+- Grande acervo técnico.
+- Conteúdo confiável.
+
+### Pontos fracos
+
+- Pesquisa manual.
+- Não possui Inteligência Artificial.
+
+---
+
+## Aegro
+
+**Site:** https://aegro.com.br
+
+Como funciona
+
+Sistema ERP para gestão agrícola.
+
+Pontos fortes
+
+- Gestão completa da fazenda.
+- Controle financeiro.
+- Estoque.
+
+Pontos fracos
+
+- Não identifica doenças automaticamente.
+- Voltado para propriedades maiores.
+
+---
+
+# Comparação entre as soluções
+
+| Solução | Diagnóstico por IA | Especializado em tomate | Gestão agrícola | Recomenda tratamento |
+|----------|-------------------|--------------------------|-----------------|----------------------|
+| Plantix | ✅ | ❌ | ❌ | ✅ |
+| PlantNet | ❌ | ❌ | ❌ | ❌ |
+| iCrop | ❌ | ❌ | ✅ | ❌ |
+| Agrobase | ❌ | ❌ | ❌ | ✅ (consulta manual) |
+| Aegro | ❌ | ❌ | ✅ | ❌ |
+| **TomEye** | ✅ | ✅ | ❌ | ✅ |
+
+---
+
+# Diferenciais do TomEye
+
+O **TomEye** diferencia-se dos concorrentes por combinar características que atualmente não são encontradas de forma integrada nas demais soluções:
+
+- 🤖 Diagnóstico automático por Inteligência Artificial;
+- 🍅 Especialização na cultura do tomate;
+- 📱 Utilização direta pelo smartphone;
+- 🇧🇷 Interface em português voltada ao produtor brasileiro;
+- 💰 Baixo custo de implantação;
+- ⚡ Diagnóstico em tempo real;
+- 🌱 Recomendações técnicas imparciais e adaptadas à realidade do pequeno produtor.
