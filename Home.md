@@ -233,7 +233,7 @@ Gestão agrícola e monitoramento da irrigação.
 - Gestão hídrica.
 - Relatórios.
 
-### Pontos fracos
+Pontos fracos
 
 - Não realiza diagnóstico visual.
 
@@ -243,16 +243,16 @@ Gestão agrícola e monitoramento da irrigação.
 
 **Site:** https://agrobaseapp.com
 
-### Como funciona
+Como funciona
 
 Catálogo de pragas, doenças e defensivos.
 
-### Pontos fortes
+Pontos fortes
 
 - Grande acervo técnico.
 - Conteúdo confiável.
 
-### Pontos fracos
+Pontos fracos
 
 - Pesquisa manual.
 - Não possui Inteligência Artificial.
@@ -273,7 +273,7 @@ Pontos fortes
 - Controle financeiro.
 - Estoque.
 
-**Pontos fracos**
+Pontos fracos
 - Não identifica doenças automaticamente.
 - Voltado para propriedades maiores.
 
