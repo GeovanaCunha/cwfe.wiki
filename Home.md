@@ -1,4 +1,4 @@
-[TESTE AA](teste aa)
+[TESTE AA](teste-aa)
 
 # 🍅 TomEye — Identificação de Doenças em Tomateiros
 
