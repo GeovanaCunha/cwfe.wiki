@@ -273,7 +273,7 @@ Pontos fortes
 - Controle financeiro.
 - Estoque.
 
-**Pontos fracos **
+**Pontos fracos**
 - Não identifica doenças automaticamente.
 - Voltado para propriedades maiores.
 
