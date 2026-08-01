@@ -273,8 +273,7 @@ Pontos fortes
 - Controle financeiro.
 - Estoque.
 
-Pontos fracos
-
+**Pontos fracos **
 - Não identifica doenças automaticamente.
 - Voltado para propriedades maiores.
 
@@ -304,3 +303,4 @@ O **TomEye** diferencia-se dos concorrentes por combinar características que at
 - 💰 Baixo custo de implantação;
 - ⚡ Diagnóstico em tempo real;
 - 🌱 Recomendações técnicas imparciais e adaptadas à realidade do pequeno produtor.
+
