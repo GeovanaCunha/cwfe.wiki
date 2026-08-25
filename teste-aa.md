@@ -1,77 +1,33 @@
-## CT-002 — Cadastro de Usuário
-
+## CT-004 — Captura e Seleção de Imagens
+ 
 | **Campo** | **Descrição** |
 |---|---|
-| **Código do Teste** | CT-002 |
-| **Nome do Teste** | Validar o cadastro de usuários |
-| **Responsável** | Gabriel G. |
+| **Código do Teste** | CT-004 |
+| **Nome do Teste** | Validar captura e seleção de imagens |
+| **Responsável** | Geovana |
 | **Data do Teste** | 22/08/2026 |
 | **Versão do Sistema** | V1.0 |
-| **Tela** | Tela de cadastro |
+| **Tela** | Tela de captura e galeria |
 | **Tipo de Teste** | Funcional |
 | **Prioridade** | Alta |
-
-
+| **Status** | Aprovado |
+ 
 ### Descrição do cenário
-
+ 
 | **Campo** | **Descrição** |
 |---|---|
-| **Objetivo do Teste** | Verificar se o sistema permite realizar o cadastro de um novo usuário utilizando dados válidos. |
-| **Explicação da Tela** | Tela responsável pelo cadastro de novos usuários no sistema TomEye. |
-| **Pré-condições** | O sistema deve estar acessível e o usuário não pode possuir um cadastro prévio com os dados utilizados no teste. |
-| **Dados de Entrada** | Dados válidos para cadastro, como nome, e-mail e senha. |
-| **Passos para Execução** | 1. Acessar a tela de cadastro.<br>2. Preencher os campos solicitados com dados válidos.<br>3. Clicar no botão de cadastro.<br>4. Verificar o comportamento do sistema após o envio. |
-| **Resultado Esperado** | O sistema deve realizar o cadastro do usuário com sucesso e apresentar a confirmação correspondente. |
-| **Resultado Obtido** | O cadastro foi realizado corretamente e o sistema apresentou o comportamento esperado. |
+| **Objetivo do Teste** | Verificar se o sistema permite capturar uma imagem pela câmera ou selecionar uma imagem da galeria do dispositivo. |
+| **Explicação da Tela** | Tela responsável pela obtenção das imagens que serão utilizadas para análise no sistema. |
+| **Pré-condições** | O usuário deve estar autenticado e conceder permissão de acesso à câmera e à galeria do dispositivo. |
+| **Dados de Entrada** | Imagem capturada pela câmera ou imagem selecionada da galeria. |
+| **Passos para Execução** | 1. Acessar a funcionalidade de captura de imagem.<br>2. Escolher a opção câmera ou galeria.<br>3. Capturar ou selecionar uma imagem válida.<br>4. Confirmar o envio da imagem.<br>5. Verificar o comportamento do sistema. |
+| **Resultado Esperado** | O sistema deve carregar corretamente a imagem escolhida e permitir sua utilização na análise. |
+| **Resultado Obtido** | A imagem foi carregada corretamente e ficou disponível para análise. |
 | **Status** | Aprovado |
 | **Observações** | Nenhuma ocorrência foi identificada durante a execução do teste. |
-
+ 
 ---
-
+ 
 ## Evidências
-
+ 
 As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
-
-<!-- Inserir os prints das evidências aqui -->
-
- <p align="center">
-  <img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/5539fa19-796f-484d-97e7-bc27d73d4a32" />
-</p>
-
-## CT-003 — Recuperação de Senha
-
-| **Campo** | **Descrição** |
-|---|---|
-| **Código do Teste** | CT-003 |
-| **Nome do Teste** | Validar a recuperação de senha |
-| **Responsável** | Gabriel G. |
-| **Data do Teste** | 22/08/2026 |
-| **Versão do Sistema** | V1.0 |
-| **Tela** | Tela de recuperação de senha |
-| **Tipo de Teste** | Funcional |
-| **Prioridade** | Alta |
-| **Status** | Aprovado |
-
-### Descrição do cenário
-
-| **Campo** | **Descrição** |
-|---|---|
-| **Objetivo do Teste** | Verificar se o sistema permite realizar a recuperação de senha por meio da palavra-chave/pergunta de segurança cadastrada pelo usuário. |
-| **Explicação da Tela** | Tela responsável pela recuperação de acesso à conta do usuário por meio da validação de uma palavra-chave/pergunta de segurança cadastrada anteriormente. |
-| **Pré-condições** | O sistema deve estar acessível e o usuário deve possuir uma conta cadastrada com uma palavra-chave/pergunta de segurança configurada. |
-| **Dados de Entrada** | Dados do usuário e resposta correta para a palavra-chave/pergunta de segurança, como o nome da primeira escola. |
-| **Passos para Execução** | 1. Acessar a tela de login.<br>2. Selecionar a opção de recuperação de senha.<br>3. Informar os dados solicitados pelo sistema.<br>4. Responder corretamente à palavra-chave/pergunta de segurança apresentada.<br>5. Prosseguir com o processo de recuperação de senha.<br>6. Verificar o comportamento apresentado pelo sistema. |
-| **Resultado Esperado** | O sistema deve validar corretamente a resposta fornecida e permitir que o usuário prossiga com o processo de recuperação de senha. |
-| **Resultado Obtido** | O sistema validou corretamente a resposta fornecida e permitiu prosseguir com o processo de recuperação de senha. |
-| **Status** | Aprovado |
-| **Observações** | Durante a execução foi apresentada uma notificação em vermelho com a mensagem: "Firebase: The user's credential is no longer valid. The user must sign in again. (auth/user-token-expired)." A ocorrência foi registrada para análise.                                                                                          
-
-## Evidências
-
-As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
-
-<!-- Inserir os prints das evidências aqui -->
-
-<p align="center">
-  <img width="651" height="701" alt="image" src="https://github.com/user-attachments/assets/aa87d6d1-56c0-43d2-a230-8f12281c55bb" />
-</p>
