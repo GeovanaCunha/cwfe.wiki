@@ -1,62 +1,233 @@
- # Área de Atuação
+## CT-002 — Cadastro de Usuário
 
-A área de atuação da **TomEye** define a região onde o sistema será implantado inicialmente e como ocorrerá sua expansão ao longo do desenvolvimento do projeto.
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-002 |
+| **Nome do Teste** | Validar o cadastro de usuários |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de cadastro |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
 
-A definição dessas regiões leva em consideração fatores como:
 
-- Concentração da produção de tomate;
-- Importância do agronegócio para a economia local;
-- Facilidade de implantação e suporte aos clientes;
-- Potencial de crescimento do mercado;
-- Possibilidade de expansão para outras culturas agrícolas.
+### Descrição do cenário
 
----
-
-# Microrregião
-
-O **TomEye** será implantado inicialmente na **Região Imediata de Mogi Guaçu**, composta pelos municípios de:
-
-- Mogi Guaçu;
-- Mogi Mirim;
-- Itapira.
-
-A escolha dessa região foi baseada em fatores econômicos, logísticos e de mercado.
-
-O agronegócio possui grande importância para a economia regional, reunindo produtores que podem se beneficiar de tecnologias voltadas ao diagnóstico precoce de doenças em plantações de tomate. Além disso, a proximidade entre os municípios facilita a implantação da plataforma, reduz custos de atendimento e permite maior aproximação com os produtores rurais.
-
-Como parte da definição da microrregião de atuação, foi realizado um levantamento da quantidade aproximada de propriedades produtoras de tomate nos municípios selecionados.
-
-| Município | Quantidade aproximada de propriedades |
-|-----------|---------------------------------------:|
-| Mogi Guaçu | 45 |
-| Mogi Mirim | 19 |
-| Itapira | 9 |
-| **Total** | **73** |
-
-Esse cenário evidencia a relevância da região para o cultivo de tomate e reforça seu potencial como mercado inicial para a implantação e validação da plataforma **TomEye**.
-
-Esses dados demonstram que a região apresenta um potencial de mercado compatível com o público-alvo da plataforma, tornando-a adequada para sua implantação inicial.
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar o cadastro de um novo usuário utilizando dados válidos. |
+| **Explicação da Tela** | Tela responsável pelo cadastro de novos usuários no sistema TomEye. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário não pode possuir um cadastro prévio com os dados utilizados no teste. |
+| **Dados de Entrada** | Dados válidos para cadastro, como nome, e-mail e senha. |
+| **Passos para Execução** | 1. Acessar a tela de cadastro.<br>2. Preencher os campos solicitados com dados válidos.<br>3. Clicar no botão de cadastro.<br>4. Verificar o comportamento do sistema após o envio. |
+| **Resultado Esperado** | O sistema deve realizar o cadastro do usuário com sucesso e apresentar a confirmação correspondente. |
+| **Resultado Obtido** | O cadastro foi realizado corretamente e o sistema apresentou o comportamento esperado. |
+| **Status** | Aprovado |
+| **Observações** | Nenhuma ocorrência foi identificada durante a execução do teste. |
 
 ---
 
-# Macrorregião
+## Evidências
 
-Após a consolidação da plataforma na microrregião, a **TomEye** prevê sua expansão para toda a **Região Sudeste**, onde se concentra aproximadamente **44,5%** da produção nacional de tomate.
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
 
-Em uma segunda etapa, a plataforma poderá expandir sua atuação para a **Região Centro-Oeste**, responsável por aproximadamente **28,1%** da produção brasileira, ampliando significativamente seu potencial de mercado.
+<!-- Inserir os prints das evidências aqui -->
 
-A expansão da plataforma será realizada por meio de:
+ <p align="center">
+  <img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/5539fa19-796f-484d-97e7-bc27d73d4a32" />
+</p>
 
-- Expansão para novas cidades e estados;
-- Desenvolvimento de novas funcionalidades;
-- Inclusão de novas culturas agrícolas;
-- Marketing digital direcionado ao agronegócio;
-- Participação em feiras e eventos do setor;
-- Parcerias com cooperativas, empresas e instituições agrícolas;
-- Fortalecimento da presença da marca no mercado.
+## CT-003 — Recuperação de Senha
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-003 |
+| **Nome do Teste** | Validar a recuperação de senha |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de recuperação de senha |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
+| **Status** | Aprovado |
+
+### Descrição do cenário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar a recuperação de senha por meio da palavra-chave/pergunta de segurança cadastrada pelo usuário. |
+| **Explicação da Tela** | Tela responsável pela recuperação de acesso à conta do usuário por meio da validação de uma palavra-chave/pergunta de segurança cadastrada anteriormente. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário deve possuir uma conta cadastrada com uma palavra-chave/pergunta de segurança configurada. |
+| **Dados de Entrada** | Dados do usuário e resposta correta para a palavra-chave/pergunta de segurança, como o nome da primeira escola. |
+| **Passos para Execução** | 1. Acessar a tela de login.<br>2. Selecionar a opção de recuperação de senha.<br>3. Informar os dados solicitados pelo sistema.<br>4. Responder corretamente à palavra-chave/pergunta de segurança apresentada.<br>5. Prosseguir com o processo de recuperação de senha.<br>6. Verificar o comportamento apresentado pelo sistema. |
+| **Resultado Esperado** | O sistema deve validar corretamente a resposta fornecida e permitir que o usuário prossiga com o processo de recuperação de senha. |
+| **Resultado Obtido** | O sistema validou corretamente a resposta fornecida e permitiu prosseguir com o processo de recuperação de senha. |
+| **Status** | Aprovado |
+| **Observações** | Durante a execução foi apresentada uma notificação em vermelho com a mensagem: "Firebase: The user's credential is no longer valid. The user must sign in again. (auth/user-token-expired)." A ocorrência foi registrada para análise.                                                                                          
+
+## Evidências
+
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
+
+<!-- Inserir os prints das evidências aqui -->
+
+<p align="center">
+  <img width="651" height="701" alt="image" src="https://github.com/user-attachments/assets/aa87d6d1-56c0-43d2-a230-8f12281c55bb" />
+</p>
+
+## CT-002 — Cadastro de Usuário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-002 |
+| **Nome do Teste** | Validar o cadastro de usuários |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de cadastro |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
+
+
+### Descrição do cenário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar o cadastro de um novo usuário utilizando dados válidos. |
+| **Explicação da Tela** | Tela responsável pelo cadastro de novos usuários no sistema TomEye. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário não pode possuir um cadastro prévio com os dados utilizados no teste. |
+| **Dados de Entrada** | Dados válidos para cadastro, como nome, e-mail e senha. |
+| **Passos para Execução** | 1. Acessar a tela de cadastro.<br>2. Preencher os campos solicitados com dados válidos.<br>3. Clicar no botão de cadastro.<br>4. Verificar o comportamento do sistema após o envio. |
+| **Resultado Esperado** | O sistema deve realizar o cadastro do usuário com sucesso e apresentar a confirmação correspondente. |
+| **Resultado Obtido** | O cadastro foi realizado corretamente e o sistema apresentou o comportamento esperado. |
+| **Status** | Aprovado |
+| **Observações** | Nenhuma ocorrência foi identificada durante a execução do teste. |
 
 ---
 
-# Perspectivas de Crescimento
+## Evidências
 
-Embora o **TomEye** tenha sido desenvolvido inicialmente para o diagnóstico de doenças em tomateiros, sua arquitetura permitirá a inclusão de novos modelos de **Inteligência Artificial** direcionados para outras culturas agrícolas, ampliando gradualmente sua área de atuação e seu público-alvo.
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
+
+<!-- Inserir os prints das evidências aqui -->
+
+ <p align="center">
+  <img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/5539fa19-796f-484d-97e7-bc27d73d4a32" />
+</p>
+
+## CT-003 — Recuperação de Senha
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-003 |
+| **Nome do Teste** | Validar a recuperação de senha |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de recuperação de senha |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
+| **Status** | Aprovado |
+
+### Descrição do cenário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar a recuperação de senha por meio da palavra-chave/pergunta de segurança cadastrada pelo usuário. |
+| **Explicação da Tela** | Tela responsável pela recuperação de acesso à conta do usuário por meio da validação de uma palavra-chave/pergunta de segurança cadastrada anteriormente. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário deve possuir uma conta cadastrada com uma palavra-chave/pergunta de segurança configurada. |
+| **Dados de Entrada** | Dados do usuário e resposta correta para a palavra-chave/pergunta de segurança, como o nome da primeira escola. |
+| **Passos para Execução** | 1. Acessar a tela de login.<br>2. Selecionar a opção de recuperação de senha.<br>3. Informar os dados solicitados pelo sistema.<br>4. Responder corretamente à palavra-chave/pergunta de segurança apresentada.<br>5. Prosseguir com o processo de recuperação de senha.<br>6. Verificar o comportamento apresentado pelo sistema. |
+| **Resultado Esperado** | O sistema deve validar corretamente a resposta fornecida e permitir que o usuário prossiga com o processo de recuperação de senha. |
+| **Resultado Obtido** | O sistema validou corretamente a resposta fornecida e permitiu prosseguir com o processo de recuperação de senha. |
+| **Status** | Aprovado |
+| **Observações** | Durante a execução foi apresentada uma notificação em vermelho com a mensagem: "Firebase: The user's credential is no longer valid. The user must sign in again. (auth/user-token-expired)." A ocorrência foi registrada para análise.                                                                                          
+
+## Evidências
+
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
+
+<!-- Inserir os prints das evidências aqui -->
+
+<p align="center">
+  <img width="651" height="701" alt="image" src="https://github.com/user-attachments/assets/aa87d6d1-56c0-43d2-a230-8f12281c55bb" />
+</p>
+
+## CT-002 — Cadastro de Usuário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-002 |
+| **Nome do Teste** | Validar o cadastro de usuários |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de cadastro |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
+
+
+### Descrição do cenário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar o cadastro de um novo usuário utilizando dados válidos. |
+| **Explicação da Tela** | Tela responsável pelo cadastro de novos usuários no sistema TomEye. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário não pode possuir um cadastro prévio com os dados utilizados no teste. |
+| **Dados de Entrada** | Dados válidos para cadastro, como nome, e-mail e senha. |
+| **Passos para Execução** | 1. Acessar a tela de cadastro.<br>2. Preencher os campos solicitados com dados válidos.<br>3. Clicar no botão de cadastro.<br>4. Verificar o comportamento do sistema após o envio. |
+| **Resultado Esperado** | O sistema deve realizar o cadastro do usuário com sucesso e apresentar a confirmação correspondente. |
+| **Resultado Obtido** | O cadastro foi realizado corretamente e o sistema apresentou o comportamento esperado. |
+| **Status** | Aprovado |
+| **Observações** | Nenhuma ocorrência foi identificada durante a execução do teste. |
+
+---
+
+## Evidências
+
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
+
+<!-- Inserir os prints das evidências aqui -->
+
+ <p align="center">
+  <img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/5539fa19-796f-484d-97e7-bc27d73d4a32" />
+</p>
+
+## CT-003 — Recuperação de Senha
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Código do Teste** | CT-003 |
+| **Nome do Teste** | Validar a recuperação de senha |
+| **Responsável** | Gabriel G. |
+| **Data do Teste** | 22/08/2026 |
+| **Versão do Sistema** | V1.0 |
+| **Tela** | Tela de recuperação de senha |
+| **Tipo de Teste** | Funcional |
+| **Prioridade** | Alta |
+| **Status** | Aprovado |
+
+### Descrição do cenário
+
+| **Campo** | **Descrição** |
+|---|---|
+| **Objetivo do Teste** | Verificar se o sistema permite realizar a recuperação de senha por meio da palavra-chave/pergunta de segurança cadastrada pelo usuário. |
+| **Explicação da Tela** | Tela responsável pela recuperação de acesso à conta do usuário por meio da validação de uma palavra-chave/pergunta de segurança cadastrada anteriormente. |
+| **Pré-condições** | O sistema deve estar acessível e o usuário deve possuir uma conta cadastrada com uma palavra-chave/pergunta de segurança configurada. |
+| **Dados de Entrada** | Dados do usuário e resposta correta para a palavra-chave/pergunta de segurança, como o nome da primeira escola. |
+| **Passos para Execução** | 1. Acessar a tela de login.<br>2. Selecionar a opção de recuperação de senha.<br>3. Informar os dados solicitados pelo sistema.<br>4. Responder corretamente à palavra-chave/pergunta de segurança apresentada.<br>5. Prosseguir com o processo de recuperação de senha.<br>6. Verificar o comportamento apresentado pelo sistema. |
+| **Resultado Esperado** | O sistema deve validar corretamente a resposta fornecida e permitir que o usuário prossiga com o processo de recuperação de senha. |
+| **Resultado Obtido** | O sistema validou corretamente a resposta fornecida e permitiu prosseguir com o processo de recuperação de senha. |
+| **Status** | Aprovado |
+| **Observações** | Durante a execução foi apresentada uma notificação em vermelho com a mensagem: "Firebase: The user's credential is no longer valid. The user must sign in again. (auth/user-token-expired)." A ocorrência foi registrada para análise.                                                                                          
+
+## Evidências
+
+As evidências da execução do teste serão adicionadas abaixo, por meio de capturas de tela que comprovem a realização e o resultado do teste.
+
+<!-- Inserir os prints das evidências aqui -->
+
+<p align="center">
+  <img width="651" height="701" alt="image" src="https://github.com/user-attachments/assets/aa87d6d1-56c0-43d2-a230-8f12281c55bb" />
+</p>
