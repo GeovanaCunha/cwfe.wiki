@@ -26,6 +26,7 @@
 | **Status** | Aprovado |
 | **Observações** | Nenhuma ocorrência foi identificada durante a execução do teste. |
  
+<img width="621" height="862" alt="Image" src="https://github.com/user-attachments/assets/fe1bcbf9-7b43-416c-b029-883c5469d4c3" />
 ---
  
 ## Evidências
