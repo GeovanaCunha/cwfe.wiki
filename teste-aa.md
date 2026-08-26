@@ -5,13 +5,13 @@
 | **Código do Teste** | CT-004 |
 | **Nome do Teste** | Validar captura e seleção de imagens |
 | **Responsável** | Geovana |
-| **Data do Teste** | 22/08/2026 |
+| **Data do Teste** | 25/08/2026 |
 | **Versão do Sistema** | V1.0 |
 | **Tela** | Tela de captura e galeria |
 | **Tipo de Teste** | Funcional |
 | **Prioridade** | Alta |
 | **Status** | Aprovado |
- 
+
 ### Descrição do cenário
  
 | **Campo** | **Descrição** |
@@ -38,11 +38,11 @@ As evidências da execução do teste serão adicionadas abaixo, por meio de cap
 | **Campo** | **Descrição** |
 |---|---|
 | **Código do Teste** | CT-005 |
-| **Nome do Teste** | Validar favoritos e filtros do histórico |
+| **Nome do Teste** | Filtrar histórico |
 | **Responsável** | Geovana |
-| **Data do Teste** | 22/08/2026 |
+| **Data do Teste** | 25/08/2026 |
 | **Versão do Sistema** | V1.0 |
-| **Tela** | Histórico e Favoritos |
+| **Tela** | Histórico |
 | **Tipo de Teste** | Funcional |
 | **Prioridade** | Média |
 | **Status** | Aprovado |
@@ -51,13 +51,13 @@ As evidências da execução do teste serão adicionadas abaixo, por meio de cap
 
 | **Campo** | **Descrição** |
 |---|---|
-| **Objetivo do Teste** | Verificar se o sistema permite favoritar registros e aplicar filtros no histórico de consultas. |
+| **Objetivo do Teste** | Verificar se o sistema permite aplicar filtros no histórico de consultas. |
 | **Explicação da Tela** | Tela responsável pelo armazenamento e organização dos registros efetuados pelo usuário. |
 | **Pré-condições** | O usuário deve possuir registros previamente armazenados no histórico. |
 | **Dados de Entrada** | Registros existentes no histórico e opções de filtro disponíveis no sistema. |
-| **Passos para Execução** | 1. Acessar a tela de histórico.<br>2. Selecionar um registro para adicionar aos favoritos.<br>3. Confirmar a inclusão nos favoritos.<br>4. Aplicar um filtro disponível.<br>5. Verificar os resultados exibidos pelo sistema. |
-| **Resultado Esperado** | O sistema deve salvar corretamente o item nos favoritos e exibir apenas os registros compatíveis com o filtro selecionado. |
-| **Resultado Obtido** | O registro foi salvo nos favoritos e os filtros retornaram os resultados esperados. |
+| **Passos para Execução** | 1. Acessar a tela de histórico.<br>2. Aplicar um filtro disponível.<br>3. Verificar os resultados exibidos pelo sistema. |
+| **Resultado Esperado** | O sistema deve exibir apenas os registros compatíveis com o filtro selecionado. |
+| **Resultado Obtido** | O registro foi salvo e os filtros retornaram os resultados esperados. |
 | **Status** | Aprovado |
 | **Observações** | Nenhuma inconsistência foi identificada durante a execução do teste. |
 
@@ -76,7 +76,7 @@ As evidências da execução do teste serão adicionadas abaixo, por meio de cap
 | **Código do Teste** | CT-006 |
 | **Nome do Teste** | Validar recebimento de notificações |
 | **Responsável** | Geovana |
-| **Data do Teste** | 22/08/2026 |
+| **Data do Teste** | 25/08/2026 |
 | **Versão do Sistema** | V1.0 |
 | **Tela** | Central de notificações |
 | **Tipo de Teste** | Funcional |
